@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.btnsContain{
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: rgba(0, 0, 255, 0.475);
+    padding: 20px;
+}
+
+.heading h2{
+    color: white;
+}
+
+.btns{
+    display: flex;
+    gap: 10px;
+}
+
+.btns button{
+    padding: 4px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 15px;
+}
+
+.btns button:hover{
+    color: red;
+}
